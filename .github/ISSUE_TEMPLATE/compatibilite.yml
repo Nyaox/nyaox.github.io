@@ -1,0 +1,48 @@
+name: Problème de compatibilité d'un appareil
+description: Nyaox ne s'installe pas ou fonctionne mal sur un appareil précis
+title: "[Compatibilité] "
+labels: ["compatibilité"]
+body:
+  - type: input
+    id: appareil
+    attributes:
+      label: Marque et modèle exact
+      placeholder: "Nvidia Shield TV Pro 2019"
+    validations:
+      required: true
+  - type: input
+    id: systeme
+    attributes:
+      label: Système et version
+      placeholder: "Android TV 11 / Windows 11 23H2"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Nyaox
+    validations:
+      required: true
+  - type: dropdown
+    id: resultat
+    attributes:
+      label: Résultat
+      options:
+        - Ne s'installe pas
+        - S'installe mais ne démarre pas
+        - Démarre, mais certaines fonctions posent problème
+        - Lecture vidéo impossible ou saccadée
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails et rapport technique anonymisé
+      render: text
+  - type: checkboxes
+    id: confidentialite
+    attributes:
+      label: Confidentialité
+      options:
+        - label: Je n'ai collé aucun identifiant, mot de passe ni adresse de serveur.
+          required: true

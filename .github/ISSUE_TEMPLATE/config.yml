@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question ou aide à l'utilisation
+    url: https://github.com/Nyaox/nyaox.github.io/discussions/categories/assistance-communautaire
+    about: L'entraide se fait dans Discussions.
+  - name: Idée ouverte, à discuter
+    url: https://github.com/Nyaox/nyaox.github.io/discussions/categories/suggestions
+    about: Proposez et votez pour les idées.
+  - name: Faille de sécurité (privé)
+    url: https://github.com/Nyaox/nyaox.github.io/security/advisories/new
+    about: Ne publiez jamais une vulnérabilité en public.
+  - name: Signaler sans compte GitHub
+    url: https://nyaox.github.io/signaler.html
+    about: Formulaire qui prépare un e-mail depuis votre messagerie.

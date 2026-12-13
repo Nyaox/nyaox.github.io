@@ -1,0 +1,79 @@
+name: Signaler un bug
+description: Un problème reproductible dans Nyaox (Android ou Windows)
+title: "[Bug] "
+labels: ["bug", "à trier"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Avant de continuer : **ne collez jamais** d'identifiant, de mot de passe, d'adresse de serveur ni de capture montrant votre source.
+        Une question d'utilisation ? Préférez Discussions › Assistance communautaire. Une faille de sécurité ? Voir SECURITY.md (signalement privé).
+  - type: dropdown
+    id: plateforme
+    attributes:
+      label: Plateforme
+      options:
+        - Android TV / Google TV
+        - Tablette Android
+        - Smartphone Android (non vérifié)
+        - Windows 10 / 11
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Nyaox
+      description: Paramètres › À propos
+      placeholder: "0.7.2 Alpha"
+    validations:
+      required: true
+  - type: input
+    id: appareil
+    attributes:
+      label: Modèle de l'appareil et version du système
+      placeholder: "TCL 55C645, Android 12"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Que se passe-t-il ?
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Étapes pour reproduire
+      placeholder: |
+        1. J'ouvre…
+        2. Je sélectionne…
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce que vous attendiez
+  - type: dropdown
+    id: source
+    attributes:
+      label: Type de source concernée
+      options:
+        - Xtream Codes
+        - Playlist M3U
+        - Guide XMLTV
+        - Contenu de démonstration
+        - Sans objet
+  - type: textarea
+    id: rapport
+    attributes:
+      label: Rapport technique anonymisé
+      description: Paramètres › Diagnostic › Copier le rapport technique
+      render: text
+  - type: checkboxes
+    id: confidentialite
+    attributes:
+      label: Confidentialité
+      options:
+        - label: Je n'ai collé aucun identifiant, mot de passe ni adresse de serveur, et mes captures n'en montrent aucun.
+          required: true

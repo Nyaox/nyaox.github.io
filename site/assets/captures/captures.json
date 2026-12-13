@@ -1,0 +1,152 @@
+[
+ {
+  "groupe": "windows",
+  "fichier": "installateur-accueil.webp",
+  "titre": "Windows — Installateur — accueil",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "installateur-options.webp",
+  "titre": "Windows — Installateur — personnaliser",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "installateur-progression.webp",
+  "titre": "Windows — Installateur — progression",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "installateur-fin.webp",
+  "titre": "Windows — Installateur — fin",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-accueil.webp",
+  "titre": "Windows — Accueil",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-tv.webp",
+  "titre": "Windows — TV en direct et guide des programmes",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-films.webp",
+  "titre": "Windows — Films",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-series.webp",
+  "titre": "Windows — Séries",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-fiche-film.webp",
+  "titre": "Windows — Fiche d'un film",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-fiche-serie.webp",
+  "titre": "Windows — Fiche d'une série",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-parametres.webp",
+  "titre": "Windows — Paramètres",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-ambiances.webp",
+  "titre": "Windows — Ambiances",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-connect.webp",
+  "titre": "Windows — Nyaox Connect",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-diagnostic.webp",
+  "titre": "Windows — Diagnostic",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "windows",
+  "fichier": "win-raccourcis.webp",
+  "titre": "Windows — Raccourcis clavier",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tv",
+  "fichier": "tv-accueil.webp",
+  "titre": "Android TV — Accueil",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tv",
+  "fichier": "tv-menu.webp",
+  "titre": "Android TV — Menu principal",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tv",
+  "fichier": "tv-films.webp",
+  "titre": "Android TV — Films",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tv",
+  "fichier": "tv-categories.webp",
+  "titre": "Android TV — Sélecteur de catégories",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tv",
+  "fichier": "tv-series.webp",
+  "titre": "Android TV — Séries",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tv",
+  "fichier": "tv-parametres.webp",
+  "titre": "Android TV — Paramètres",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tv",
+  "fichier": "tv-connect.webp",
+  "titre": "Android TV — Nyaox Connect",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tablette",
+  "fichier": "tab-accueil.webp",
+  "titre": "Tablette — Accueil",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tablette",
+  "fichier": "tab-films.webp",
+  "titre": "Tablette — Catalogue Films",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ },
+ {
+  "groupe": "tablette",
+  "fichier": "tab-fiche.webp",
+  "titre": "Tablette — Fiche d'un film",
+  "source": "Capture réelle, contenu de démonstration (GitHub Actions, 10 déc. 2026)"
+ }
+]

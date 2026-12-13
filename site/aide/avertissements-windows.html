@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avertissements de sécurité Windows — Nyaox</title>
+<meta name="description" content="Nyaox — Television, reimagined. Lecteur IPTV gratuit et premium pour vos propres sources M3U, Xtream Codes et XMLTV.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nyaox">
+<meta property="og:title" content="Avertissements de sécurité Windows — Nyaox">
+<meta property="og:description" content="Nyaox — Television, reimagined. Lecteur IPTV gratuit et premium pour vos propres sources M3U, Xtream Codes et XMLTV.">
+<meta property="og:url" content="https://nyaox.github.io/aide/avertissements-windows.html">
+<meta property="og:image" content="https://nyaox.github.io/assets/img/nyaox-social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico">
+<link rel="preload" href="../assets/fonts/inter-light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/nyaox.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="alpha-bar">Nyaox est en <strong>phase Alpha</strong> : des défauts peuvent subsister. Gratuit aujourd'hui et pour toujours. <a href="../alpha.html">En savoir plus</a></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Nyaox — accueil"><img class="wm" src="../assets/img/nyaox-wordmark-dark.webp" alt="Nyaox" width="120" height="30"></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../fonctionnalites.html">Fonctionnalités</a><a href="../telecharger.html">Télécharger</a><a href="../aide/index.html">Aide</a><a href="../communaute.html">Communauté</a><a href="../versions.html">Versions</a></nav>
+</div></header>
+<main id="contenu">
+<div class="doc"><div class="crumbs"><a href="index.html">Centre d'aide</a> › Avertissements de sécurité Windows</div><h1>Avertissements de sécurité Windows</h1>
+<p>Windows protège votre ordinateur avec trois outils différents. Ils n'ont pas le même rôle.</p>
+<table>
+<thead>
+<tr>
+<th>Outil</th>
+<th>Ce qu'il fait</th>
+<th>Ce que vous pouvez voir avec Nyaox</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Microsoft Defender SmartScreen</strong></td>
+<td>Évalue la <strong>réputation</strong> d'un programme téléchargé : est-il connu, signé par un éditeur reconnu, téléchargé par beaucoup de personnes ?</td>
+<td>« Windows a protégé votre ordinateur » au premier lancement de l'installateur.</td>
+</tr>
+<tr>
+<td><strong>Microsoft Defender Antivirus</strong></td>
+<td><strong>Analyse le contenu</strong> des fichiers à la recherche de logiciels malveillants.</td>
+<td>Normalement rien. Une alerte de menace serait un vrai signal d'arrêt.</td>
+</tr>
+<tr>
+<td><strong>Pare-feu Windows</strong></td>
+<td>Contrôle quels programmes peuvent <strong>communiquer sur le réseau</strong>.</td>
+<td>Une demande d'autorisation réseau lors de l'utilisation de Nyaox Connect.</td>
+</tr>
+</tbody>
+</table>
+<h2>Pourquoi SmartScreen affiche un avertissement</h2>
+<p>Nyaox Desktop Alpha n'a <strong>pas encore de signature Authenticode reconnue</strong> (un certificat payant
+qui identifie officiellement l'éditeur) et il est encore peu téléchargé. SmartScreen affiche donc
+un avertissement de <strong>réputation</strong>. Cet avertissement <strong>ne garantit pas</strong> qu'un fichier est sain,
+et son absence non plus : c'est pourquoi nous vous demandons de vérifier le fichier vous-même.</p>
+<h2>Vérifier avant d'installer</h2>
+<ol>
+<li><strong>Origine</strong> : le fichier vient du site officiel Nyaox ou de sa page de versions officielle.</li>
+<li><strong>Empreinte SHA-256</strong> : identique à celle affichée sur le site (voir le guide Windows).</li>
+<li><strong>Analyse antivirus</strong> : clic droit → <strong>Analyser avec Microsoft Defender</strong> → aucune menace.
+Si ces trois vérifications sont bonnes, vous pouvez cliquer sur <strong>Informations complémentaires</strong>
+puis <strong>Exécuter quand même</strong>.</li>
+</ol>
+<h2>Si une menace est détectée</h2>
+<p><strong>N'installez pas Nyaox.</strong> Supprimez le fichier et signalez-nous le problème (page
+« Signaler un problème ») en indiquant le nom de la menace affiché par Windows.</p>
+<h2>Ce que nous ne vous demanderons jamais</h2>
+<ul>
+<li>Désactiver Microsoft Defender, SmartScreen ou le pare-feu Windows.</li>
+<li>Ajouter une exclusion à l'antivirus.</li>
+</ul>
+<h2>Nyaox Connect et le pare-feu</h2>
+<p>Nyaox Connect envoie une source de votre ordinateur vers votre télévision <strong>sur votre réseau
+local</strong>. Pour trouver la télévision, Nyaox doit communiquer sur ce réseau ; Windows peut donc
+demander une autorisation. Cochez uniquement <strong>Réseaux privés</strong> (votre domicile) et <strong>jamais
+Réseaux publics</strong> (gare, hôtel, café). Le transfert est chiffré et protégé par un code à usage
+unique ; aucune donnée ne passe par Internet.</p></div>
+</main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><img src="../assets/img/nyaox-wordmark-dark.webp" alt="Nyaox" style="height:28px;mix-blend-mode:lighten;margin-bottom:12px">
+      <p>Television, reimagined.</p>
+      <p>Créé par envie. Partagé gratuitement. Amélioré ensemble. Ensemble, rendons la vie meilleure.</p>
+      <p>Nyaox est un lecteur multimédia : aucune chaîne n'est incluse, aucun abonnement IPTV n'est fourni, aucun film ni aucune série n'est hébergé et aucun fournisseur IPTV n'est recommandé. Vous devez disposer des droits nécessaires pour accéder à vos sources.</p></div>
+    <div><h4>Nyaox</h4><a href="../fonctionnalites.html">Fonctionnalités</a><a href="../telecharger.html">Télécharger</a><a href="../compatibilite.html">Compatibilité</a><a href="../alpha.html">Programme Alpha</a><a href="../versions.html">Versions</a><a href="../feuille-de-route.html">Feuille de route</a></div>
+    <div><h4>Aide</h4><a href="../aide/index.html">Centre d'aide</a><a href="../aide/verifier.html">Vérifier un téléchargement</a><a href="../aide/avertissements-windows.html">Avertissements Windows</a><a href="../communaute.html">Communauté</a><a href="../signaler.html">Signaler un problème</a><a href="../contact.html">Contact</a></div>
+    <div><h4>Informations</h4><a href="../confidentialite.html">Confidentialité</a><a href="../conditions.html">Conditions d'utilisation</a><a href="../mentions-legales.html">Mentions légales</a><a href="../licences.html">Licences tierces</a></div>
+  </div>
+  <div class="legal">© 2026 Nyaox — projet indépendant et gratuit. Gratuit aujourd'hui et pour toujours : sans abonnement, sans publicité, sans compte.
+  Aucun cookie, aucune statistique, aucun traceur sur ce site. Données météo : <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0).</div>
+</div></footer>
+<script src="../assets/nyaox.js" defer></script>
+</body>
+</html>

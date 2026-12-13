@@ -1,0 +1,32 @@
+title: "[Appareil] "
+labels: ["compatibilité"]
+body:
+  - type: input
+    id: appareil
+    attributes:
+      label: Marque et modèle
+    validations:
+      required: true
+  - type: input
+    id: systeme
+    attributes:
+      label: Système et version
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Nyaox
+    validations:
+      required: true
+  - type: dropdown
+    id: resultat
+    attributes:
+      label: Résultat global
+      options: ["Fonctionne parfaitement", "Fonctionne avec de petits défauts", "Fonctionne mal", "Ne fonctionne pas"]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails (télécommande, lecture, guide, Connect…)

@@ -1,0 +1,38 @@
+name: Suggérer une amélioration
+description: Une idée précise pour Nyaox (les idées ouvertes vont dans Discussions › Suggestions)
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: "Nyaox ne fournira jamais de contenu, d'abonnement ni de guide des programmes externe : les suggestions de ce type seront fermées."
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Quel problème voulez-vous résoudre ?
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+    validations:
+      required: true
+  - type: dropdown
+    id: plateforme
+    attributes:
+      label: Plateforme(s)
+      multiple: true
+      options:
+        - Android TV / Google TV
+        - Tablette Android
+        - Smartphone Android
+        - Windows
+        - Toutes
+  - type: checkboxes
+    id: confidentialite
+    attributes:
+      label: Confidentialité
+      options:
+        - label: Je n'ai collé aucun identifiant, mot de passe ni adresse de serveur.
+          required: true

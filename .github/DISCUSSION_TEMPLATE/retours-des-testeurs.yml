@@ -1,0 +1,38 @@
+title: "[Test] "
+labels: ["retour de test"]
+body:
+  - type: markdown
+    attributes:
+      value: "Merci de tester Nyaox ! Ne publiez jamais d'identifiant, d'adresse de serveur ni de capture montrant votre source."
+  - type: input
+    id: version
+    attributes:
+      label: Version testée
+    validations:
+      required: true
+  - type: input
+    id: appareil
+    attributes:
+      label: Appareil et système
+    validations:
+      required: true
+  - type: textarea
+    id: positif
+    attributes:
+      label: Ce qui fonctionne bien
+  - type: textarea
+    id: negatif
+    attributes:
+      label: Ce qui pose problème
+  - type: dropdown
+    id: fluidite
+    attributes:
+      label: Fluidité ressentie
+      options: ["Excellente", "Bonne", "Moyenne", "Insuffisante"]
+  - type: checkboxes
+    id: confidentialite
+    attributes:
+      label: Confidentialité
+      options:
+        - label: Je n'ai publié aucun identifiant, mot de passe ni adresse de serveur.
+          required: true
