@@ -34,7 +34,7 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") lb.classList.remove("open"); });
   }
 
-  // Téléchargements : lus depuis releases.json (seules les versions validées manuellement y figurent)
+  // Téléchargements : lus depuis releases.json (seules les versions publiées manuellement y figurent)
   var dl = document.getElementById("downloads");
   if (dl && window.fetch) {
     fetch(dl.dataset.manifest, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (m) {
