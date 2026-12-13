@@ -4,6 +4,7 @@ Mis à jour à chaque version. Signalez un problème absent de cette liste : [Is
 
 ## Toutes plateformes
 
+- **Phase Alpha** : Android 0.7.2 et Desktop 0.2.1 ont passé l'ensemble des tests automatiques (compilation signée, mises à jour sans perte de données, réactivité, licences). Les essais complets de ces deux versions sur appareils réels sont encore en cours : vos retours sont précieux.
 - Le guide des programmes dépend entièrement du guide XMLTV fourni par votre source : une chaîne sans identifiant correspondant reste sans programme (voir Paramètres › Diagnostic).
 
 ## Android 0.7.2 Alpha

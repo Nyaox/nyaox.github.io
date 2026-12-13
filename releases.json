@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "_note": "Seules les versions validées manuellement sur de vrais appareils (public: true) apparaissent sur le site. Ce fichier est mis à jour uniquement par le workflow « Publier une version validée ». Les entrées ci-dessous sont des emplacements prévus : taille, date et SHA-256 seront renseignés à la publication.",
+  "_note": "Seules les versions publiées manuellement par le workflow « Publier une version validée » (public: true) apparaissent sur le site. Phase Alpha : tests automatiques complets, essais sur appareils réels en cours.",
   "releases": [
     {
       "platform": "android-tv",
