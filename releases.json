@@ -3,30 +3,6 @@
   "_note": "Seules les versions validées manuellement sur de vrais appareils (public: true) apparaissent sur le site. Ce fichier est mis à jour uniquement par le workflow « Publier une version validée ». Les entrées ci-dessous sont des emplacements prévus : taille, date et SHA-256 seront renseignés à la publication.",
   "releases": [
     {
-      "platform": "android-tv",
-      "version": "0.7.2 Alpha",
-      "file": "Nyaox-Android-0.7.2.apk",
-      "size": 0,
-      "date": "",
-      "url": "https://github.com/Nyaox/nyaox.github.io/releases/download/android-v0.7.2/Nyaox-Android-0.7.2.apk",
-      "sha256": "",
-      "notes": "Première version publique pour Android TV et Google TV.",
-      "public": false,
-      "retiree": null
-    },
-    {
-      "platform": "android-mobile",
-      "version": "0.7.2 Alpha",
-      "file": "Nyaox-Android-0.7.2.apk",
-      "size": 0,
-      "date": "",
-      "url": "https://github.com/Nyaox/nyaox.github.io/releases/download/android-v0.7.2/Nyaox-Android-0.7.2.apk",
-      "sha256": "",
-      "notes": "Même fichier que la version TV. Tablette testée ; smartphone non vérifié.",
-      "public": false,
-      "retiree": null
-    },
-    {
       "platform": "windows",
       "version": "0.2.1 Alpha",
       "file": "Nyaox-Desktop-Setup-0.2.1.exe",
@@ -36,6 +12,30 @@
       "sha256": "",
       "notes": "Première version publique pour Windows 10 / 11 (64 bits). Installateur sans signature Authenticode : vérifiez l'empreinte SHA-256.",
       "public": false,
+      "retiree": null
+    },
+    {
+      "platform": "android-tv",
+      "version": "0.7.2 Alpha",
+      "file": "Nyaox-Android-0.7.2.apk",
+      "size": 4147734,
+      "date": "2026-12-13",
+      "url": "https://github.com/Nyaox/nyaox.github.io/releases/download/android-v0.7.2/Nyaox-Android-0.7.2.apk",
+      "sha256": "ebdc403415eaca6954d445743cc5c95b5f2f70eb6673103fab8d38a632d0a4a5",
+      "notes": "Première version publique de Nyaox pour Android TV, Google TV et tablettes Android.",
+      "public": true,
+      "retiree": null
+    },
+    {
+      "platform": "android-mobile",
+      "version": "0.7.2 Alpha",
+      "file": "Nyaox-Android-0.7.2.apk",
+      "size": 4147734,
+      "date": "2026-12-13",
+      "url": "https://github.com/Nyaox/nyaox.github.io/releases/download/android-v0.7.2/Nyaox-Android-0.7.2.apk",
+      "sha256": "ebdc403415eaca6954d445743cc5c95b5f2f70eb6673103fab8d38a632d0a4a5",
+      "notes": "Même fichier que la version TV. Tablette testée ; smartphone non vérifié.",
+      "public": true,
       "retiree": null
     }
   ]
